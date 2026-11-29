@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freelancer Jobs | Verified Links</title>
+  <meta name="description" content="Verified freelance job and AI training platform links, with guidance for staying safe.">
+  <link rel="icon" type="image/jpeg" href="logo-cropped.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Freelancer Jobs home">
+      <img class="brand-logo" src="logo-cropped.jpg" alt="WorkSphere Freelancing Jobs">
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="opportunities.html">Find jobs</a>
+      <a href="#library">Assessment library</a>
+      <a href="#how-to-use">How to use</a>
+    </nav>
+    <span class="document-count" id="headerCount">33 job sites · 22 resources</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">FREELANCE JOB DIRECTORY</p>
+        <h1>Study smarter.<br><span>Find answers faster.</span></h1>
+        <div class="hero-actions">
+          <a class="hero-button primary" href="opportunities.html">Explore job sites <span aria-hidden="true">↗</span></a>
+          <a class="hero-button secondary" href="#library">Browse assessment guides</a>
+        </div>
+      </div>
+      <p class="hero-copy">Browse 22 reference documents covering AI evaluations, onboarding, annotations, and assessment answers.</p>
+    </section>
+
+    <section class="importance" aria-label="About AI training jobs">
+      <div>
+        <p class="eyebrow">WHY IT MATTERS</p>
+        <h2>AI training jobs build better technology</h2>
+      </div>
+      <p>AI training professionals review, label, and improve the information that powers real AI systems. Clear guidance and accurate evaluations help ensure models are safe, useful, and reliable.</p>
+    </section>
+
+    <section class="library" id="library">
+      <div class="library-head">
+        <div>
+          <p class="eyebrow">ASSESSMENT RESOURCES</p>
+          <h2 id="resultsTitle">All documents</h2>
+        </div>
+        <p id="resultCount"></p>
+      </div>
+      <section class="controls" aria-label="Document controls">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+          <input id="search" type="search" placeholder="Search titles, projects, and topics" autocomplete="off">
+        </label>
+        <div class="filters" id="filters" aria-label="Filter by category"></div>
+      </section>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3>No documents found</h3>
+        <p>Try another search or category.</p>
+      </div>
+    </section>
+
+    <section class="how-to" id="how-to-use">
+      <p class="eyebrow">QUICK START</p>
+      <h2>How to use the library</h2>
+      <div class="steps">
+        <div><strong>1</strong><span><b>Search</b> for a project or topic.</span></div>
+        <div><strong>2</strong><span><b>Filter</b> the results by document type.</span></div>
+        <div><strong>3</strong><span><b>Open</b> the PDF or DOCX in a new tab.</span></div>
+      </div>
+      <p class="notice">Reference documents may change. Confirm important details against the latest official instructions.</p>
+    </section>
+  </main>
+
+  <template id="cardTemplate">
+    <article class="card">
+      <div class="card-top">
+        <span class="category"></span>
+        <button class="open-button" type="button" aria-label="Open document" title="Open document">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        </button>
+      </div>
+      <h3></h3>
+      <p class="preview"></p>
+      <div class="card-footer">
+        <span class="format"></span>
+        <span class="details paid-details">$10 to access</span>
+      </div>
+    </article>
+  </template>
+
+  <div class="modal-backdrop" id="paymentModal" hidden>
+    <section class="payment-modal" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">ASSESSMENT ANSWERS</p>
+      <h2 id="paymentTitle">Unlock the answer library</h2>
+      <p class="payment-copy">Get access to every assessment answer and guide for one-time access.</p>
+      <div class="price-row">
+        <strong>$10</strong>
+        <span>One-time access</span>
+      </div>
+      <button class="pay-button" id="payButton" type="button">Continue to Paystack</button>
+      <p class="payment-note" id="paymentNote">Secure checkout through Paystack.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <span class="copyright">© 2025 Freelancer Jobs</span>
+    <div class="footer-support">
+      <span>For support:</span>
+      <a href="mailto:gelfeg7@gmail.com">gelfeg7@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
